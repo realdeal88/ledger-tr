@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "ledger-tr",
+  "owner": {
+    "name": "realdeal88"
+  },
+  "metadata": {
+    "description": "Claude Code için canlı proje hafızası — bağlamı bir daha asla bir /compact veya yeniden başlatmayla kaybetmeyin.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ledger",
+      "source": "./",
+      "displayName": "ledger — Living Project Memory",
+      "description": "Claude Code için her zaman açık proje hafızası. Oturum başında auto-catchup, her compaction ve oturum sonunda auto-snapshot yapan canlı dosyalar — böylece hiçbir bağlam sıfırlamayla kaybolmaz. Beş bloke etmeyen hook ile kendi kendine çalışır; işi asla zorlamaz.",
+      "version": "1.0.0",
+      "author": {
+        "name": "realdeal88"
+      },
+      "homepage": "https://github.com/realdeal88/ledger-tr",
+      "repository": "https://github.com/realdeal88/ledger-tr",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "session-memory",
+        "context-management",
+        "project-tracking",
+        "handoff",
+        "catchup",
+        "living-files",
+        "claude-code",
+        "hooks"
+      ]
+    }
+  ]
+}
