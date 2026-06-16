@@ -10,7 +10,7 @@
   },
   "homepage": "https://github.com/realdeal88/ledger-tr",
   "repository": "https://github.com/realdeal88/ledger-tr",
-  "license": "MIT",
+  "license": "CC-BY-ND-4.0",
   "keywords": [
     "session-memory",
     "context-management",

@@ -13,7 +13,7 @@ Kendi kendine çalışır. Onu hiç çağırmazsınız.
 
 [Kurulum](#kurulum) · [Nasıl çalışır](#nasıl-çalışır) · [Canlı dosyalar](#canlı-dosyalar) · [Güvenlik](#güvenlik-ve-tasarım-ilkeleri)
 
-`MIT` · Claude Code eklentisi + becerisi · sıfır bağımlılıklı çekirdek
+`CC BY-ND 4.0` · Claude Code eklentisi + becerisi · sıfır bağımlılıklı çekirdek
 
 <br>
 
@@ -139,4 +139,4 @@ ledger bilerek tutucudur. Bir *izleme* sistemidir, bir otonomi motoru değil —
 
 ## Lisans
 
-[MIT](LICENSE) © realdeal88
+[CC BY-ND 4.0](LICENSE) © realdeal88
