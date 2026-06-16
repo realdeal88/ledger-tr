@@ -15,6 +15,10 @@ Kendi kendine çalışır. Onu hiç çağırmazsınız.
 
 `MIT` · Claude Code eklentisi + becerisi · sıfır bağımlılıklı çekirdek
 
+<br>
+
+<img src="assets/demo.gif" alt="ledger yeni bir oturumun başında son durumu toplar — son oturum, devam edenler, açık karar ve canlı dosyalar — ve tam kaldığınız yerden devam eder" width="840">
+
 </div>
 
 ---
